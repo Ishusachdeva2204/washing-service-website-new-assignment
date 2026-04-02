@@ -1,0 +1,443 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+body{
+     font-family: Arial, Helvetica, sans-serif ;
+     line-height: 1.6;
+     color: #333;
+
+}
+.navbar{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    width: 97%;
+    height: 100px;
+    margin-left: 25px;
+    background-color: white;
+}
+.navlinks{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+ul{
+    list-style: none;
+   
+}
+ul li a{
+    font-size: 1.1rem;
+    margin: 10px;
+    color: rgba(32, 32, 32, 0.507);
+     text-decoration: none;
+    
+}
+.Username a{
+    font-size: 0.9rem;
+    font-weight: bold;
+    width: 100px;
+    padding: 15px;
+    color: rgb(16, 181, 236);
+    background-color: rgba(183, 220, 233, 0.877);;
+    height: 50px;
+    border-radius: 10px;
+    margin-right: 50px;
+    text-decoration: none;
+    text-align: center;
+}
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgba(250, 250, 250, 0.842);
+    height: max-content;
+
+}
+.content{
+    margin-left: 80px;
+    margin-top: 40px;
+}
+.main img{
+    margin-top: 20px;
+    margin-right: 100px;
+    width: fit-content;
+    height: 380px;
+
+}
+.content1{
+    font-size: 2.4rem;
+    font-weight: bolder;
+    color: #333333e7;
+}
+.content2{
+    font-size: 2.4rem;
+    font-weight: bolder;
+    color:rgb(57, 185, 236);
+
+}
+.content3{
+    font-size: 1rem;
+    font-weight: 100;
+    color: #33333357;
+}
+.service{
+    width: 220px;
+    height: 60px;
+    background-color:rgb(57, 185, 236) ;
+    color: white;
+    padding: 20px;
+    margin-top: 28px;
+    border-radius: 15px;
+    font-size: 0.9rem;
+    text-align: center;
+}
+.service a{
+    text-decoration: none;
+    background-color:rgb(57, 185, 236) ;
+    color: white;
+}
+#icons{
+   margin-right: 5px;
+    color: white;
+    text-align: center;
+    
+}
+.achievement{
+    width: 100%;
+    height: 150px;
+    background-color:rgb(48, 194, 251) ;
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+    margin-top: 75px;
+    
+}
+.achievement h2{
+    font-size: 2.8rem;
+    color: rgba(0, 0, 0, 0.733);
+}
+.achievement h5{
+    font-size: 2.1rem;
+}
+.achievement p{
+    font-size: 1.3rem;
+    
+}
+.borderright{
+    border-right: 1px solid rgba(255, 255, 255, 0.134);
+    margin: 10px;
+    padding-right: 60px;
+    margin-left: 20px;
+}
+  .service1{
+    background-color: rgba(128, 128, 128, 0.081);
+    color: #333333;
+    margin-top: 60px;
+    padding: 20px;
+    width: 100%;
+} 
+.ourservices{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border-radius: 12px;
+} 
+.ourservices1{
+    height: 680px;
+    width: 40%;
+    background-color: white;
+    border: 1px solid white;
+   border-radius: 12px;
+    padding: 10px;
+
+}
+.ourservices1 h2{
+    font-size: 2rem;
+    padding: 0px;
+
+}
+.ourservices1 .line1{
+    
+    margin-bottom: 20px;
+
+}
+.ourservices1 li{
+    display: flex;
+    
+    align-items: center;
+    margin-top: 15px;
+    margin-left: 0;
+    margin-right: 10px;
+    padding: 10px;
+     display: flex;
+    align-items:center;
+    justify-content: space-between;
+} 
+.ourservices1 li P{
+    margin: 5px;
+   
+    
+}
+.ourservices1 li button{
+    align-items:flex-end;
+    padding: 15px;
+border: 1px solid white;
+align-self: self-end;
+margin-right: 0;
+border-radius: 12px;
+width: 150px;
+
+
+
+}
+.items{
+    display: flex;
+    justify-content: flex-start;
+    align-items: start;
+    text-align: left;
+    vertical-align: auto;
+}
+.rupee{
+    color: rgba(0, 0, 255, 0.607);
+}
+#alert{
+    margin-top: 20px;
+}
+.service2{
+    display: block;
+    justify-content: space-around;
+    align-items: center;
+}
+hr{
+    font-size: 0.8rem;
+}
+.addeditem {
+    text-align: center;
+    padding: 20px;
+    width: 400px;
+    height: 400px;
+    margin-left: 150px;
+    background-color: rgba(128, 128, 128, 0.081) ;
+    border: 1px solid rgba(128, 128, 128, 0.081) ;
+    border-radius: 12px;
+    margin-top: 10px;
+}
+.addeditem1{
+    background-color: white;
+    width:350px ;
+    height:370px ;
+    border: 1px solid white;
+    border-radius: 12px;
+}
+.addeditem table{
+    background-color: rgba(128, 128, 128, 0.081);
+    width: 100%;
+    padding: 5px;
+    margin-top: 20px;
+
+}
+.addeditem1 h3{
+    padding: 8px ;
+    margin-top: 5px;
+}
+.icon{
+    font-size: 50px;
+    margin-top: 5px;
+    padding: 2px;
+}
+.noitem{
+    text-align: center;
+    padding: 25px;
+    margin-bottom: 35px;
+    font-size: 0.9rem;
+}
+.totalamount{
+    display: flex;
+    justify-content: space-around;
+    padding:3px;
+    margin: 5px;
+    align-items: flex-end;
+
+}
+
+.booknow{
+    margin-top: 10px;
+    padding: 20px;
+    width: 400px;
+    height: 300px;
+    margin-left: 150px;
+    background-color: rgba(128, 128, 128, 0.081) ;
+    border: 1px solid rgba(128, 128, 128, 0.081) ;
+    border-radius: 12px;
+}
+.emailphone{
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+
+}
+.name{
+    width: 350px;
+    border: 1px solid  rgba(128, 128, 128, 0.081) ;
+    height: 45px;
+    margin: 2px;
+    border-radius: 12px;
+    padding: 8px;
+}
+input{
+    padding: 5px;
+    margin: 5px;
+}
+.email{
+    
+    border: 1px solid  rgba(128, 128, 128, 0.081) ;
+    height: 45px;
+    margin: 2px;
+    border-radius: 12px;
+    padding: 8px;
+}
+    .phone{
+        border: 1px solid  rgba(128, 128, 128, 0.081) ;
+    height: 45px;
+    margin: 2px;
+    border-radius: 12px;
+    padding: 8px;
+    }
+.bookbtn{
+    width: 350px;
+    padding: 15px;
+    margin-top: 25px;
+    border-radius: 12px;
+    background-color: rgba(0, 0, 255, 0.562);
+    color:white;
+    text-align: center;
+    cursor: pointer;
+    border: 1px solid rgba(0, 0, 255, 0.562);
+
+}
+button{
+    cursor: pointer;
+}
+.premiumservicess{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.premiumservice img{
+    height: 100px;
+    width: 100px;
+    margin-left: 40px;
+    margin-top: 20px;
+    padding: 5px;
+    text-align: center;
+
+}
+.customersupport img{
+      height: 100px;
+    width: 100px;
+      text-align: center;
+
+}
+.hasslefree img,.affordable img{
+      height: 100px;
+    width: 100px;
+      text-align: center;
+
+}
+.customersupport p,.premiumservice p,.hasslefree p,.affordable p {
+    font-size: 0.8rem;
+    text-align: center;
+    color:rgba(128, 128, 128, 0.607) ;
+}
+.newsletter{
+    height: 180px;
+    width: 100%;
+    background-color:rgb(48, 194, 251)  ;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    color: white;
+}
+.newsletter h2{
+    font-size: 2.5rem;
+}
+.inputcolumn{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.full{
+    width: 280px;
+    height: 40px;
+    padding: 15px;
+    background-color: rgba(63, 199, 252, 0.758) ;
+    border:1px solid rgba(255, 255, 255, 0.263) ;
+    margin: 20px;
+    color: rgba(255, 255, 255, 0.889);
+
+}
+.emaill{
+    width: 280px;
+    height: 40px;
+    padding: 15px;
+    color: rgba(255, 255, 255, 0.889);
+    background-color: rgba(63, 199, 252, 0.758);
+     border:1px solid rgba(255, 255, 255, 0.263) ;
+     margin: 20px;
+    
+
+
+}
+.subscribe{
+    width: 280px;
+    height: 40px;
+    padding: 15px;
+    background-color: white ;
+    border:1px solid rgba(255, 255, 255, 0.263) ;
+    margin-left: 20px;
+    font-size:1.1rem ;
+    text-align: center;
+    color:  rgba(63, 198, 252, 0.929);
+    cursor: pointer;
+    
+
+}
+.endpart{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    height: 250px;
+    padding: 10px;
+}
+.logo h1{
+    margin-bottom: 20px;
+}
+.important{
+    margin-top:20px ;
+    padding: 5px;
+
+}
+.contact{
+    margin-bottom: 50px;
+    padding: 5px;
+}
+.folowUs{
+    margin-bottom: 63px;
+    padding: 8px;
+}
+.folowicon{
+    padding: 8px;
+    font-size: 1.5rem;
+}
+#booknow:disabled {
+  background: #d3d3d3;
+  color: #888;
+  box-shadow: none;
+  cursor: not-allowed;
+  border: none;
+}

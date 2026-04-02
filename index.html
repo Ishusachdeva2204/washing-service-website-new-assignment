@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laundry website</title>
+    <link  rel="stylesheet" href="style.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+ <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+    
+  </head>
+  <body>
+      <header>
+        <nav class="navbar">
+            <h1>
+                Logo
+            </h1>
+            <ul class="navlinks">
+                <li><a href="#home">Home</a</li>
+                <li><a href="#service">Services</a></li> 
+                  <li><a href="#contact">About Us</a></li>
+                   <li><a href="#contact">Contact Us</a></li>
+            </ul>
+            <p class="Username"><a href="#username">Username</a></p>
+        </nav>
+      </header>
+     <main>
+        <div class="main">
+        <div class="content">
+            <p class="content1">Revitalize Your<br> Clothes with Expert</p>
+            <p class="content2">Laundry services!</p>
+            <p class="content3">From premium dry cleaning to swift wash and fold, we <br> deliver care and convience. Schedule a pickup and <br>rediscover the freshness of your clothes today!</p>
+            <h2 class="service"><ion-icon id="icons" name="browsers"></ion-icon><a href="#service">Book a service today!</a></h2>
+        </div>
+        <div>
+            <img src="image copy.png" alt="laundry website image">
+        </div>
+        </div>
+
+        <div class="achievement">
+            <div>
+                <h2>Our Achievements</h2>
+            </div>
+            <div class="borderright">
+                <h5>15+</h5> 
+                <p>Laundry Services</p>
+            </div>
+            <div class="borderright">
+               <h5> 240+</h5> 
+               <p>Happy Customers</p> 
+            </div>
+            <div>
+               <h5> 2+ Yrs</h5> 
+               <p> Experience</p> 
+            </div>
+
+
+        </div>
+         <section id="service" class="service1">
+            <div class="ourservices">
+                 <div class="ourservices1">
+                <h2>Our Services</h2>
+                <p class="line1">Click On The Add To Cart Button To Add The Services To Your Cart</p>
+                <hr>
+                <ul>
+                    <li>
+                        <div class="items">
+                       <p>👕  Dry Cleaning</p>
+                        <P class="rupee">₹200.00
+                        </P>
+                        </div>
+                        <div>
+                        <button class="addbtn" data-name="Dry Cleaning" data-price="200.00"> Add Item ⊕ </button>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="items">
+                        <p>👔  Wash and Fold</p>
+                        <P class="rupee">₹100.00
+                        </P>
+                        </div>
+                        <div>
+                         <button class="addbtn" data-name="Wash and Fold" data-price="100.00"> Add Item ⊕ </button>
+                         </div>
+                    </li>
+                    <li>
+                        <div class="items">
+                        <p>🥼  Ironing</p>
+                        <P class="rupee">₹30.00
+                        </P>
+                        </div>
+                        <div class="items">
+                         <button class="addbtn" data-name="Ironing" data-price="30.00" > Add Item ⊕ </button>
+                         </div>
+                    </li>
+                    <li>
+                        <div class="items">
+                        <p>🥼  Stain Removal</p>
+                        <P class="rupee">₹500.00
+                        </P>
+                        </div>
+                        <div>
+                         <button class="addbtn" data-name="Stain Removal" data-price="500.00"> Add Item ⊕ </button>
+                         </div>
+                    </li>
+                    <li>
+                        <div class="items">
+                        <p>👕  Leather and Suede Cleaning</p>
+                        <P class="rupee">₹999.00
+                        </P>
+                        </div>
+                        <div>
+                         <button class="addbtn" data-name="Leather and Suede Cleaning" data-price="999.00" > Add Item ⊕ </button>
+                         </div>
+                    </li>
+                    <li>
+                        <div class="items">
+                        <p>👗  Wedding Dress Cleaning</p>
+                        <P class="rupee">₹2800.00
+                        </P>
+                        </div>
+                        <div>
+                         <button class="addbtn" data-name="Wedding Dress Cleaning" data-price="2800.00" > Add Item ⊕ </button>
+                         </div>
+                    </li>
+                </ul>
+                <hr>
+                <p class="rupee" id="alert">
+                  <ion-icon name="information-circle-outline"></ion-icon> Add the items to the cart and book now
+                </p>
+                 </div>
+
+              
+            <div class="service2">
+                <div class="addeditem">
+                    <div class="addeditem1">
+                    <h3>
+                        Added Items
+                    </h3>
+                    <table id="cartTable" >
+                        <thead>
+                        <tr>
+                            <td>Sno.</td>
+                            <td>Service Name</td>
+                            <td>Price</td>
+                        </tr>
+                        </thead>
+                        <tbody id="cartbody"></tbody>
+                    </table>
+                    <div id="emptycart">
+                    <p class="icon">
+                          <ion-icon name="information-circle-outline"></ion-icon>
+                    </p>
+                    <div class="noitem">
+                    <p >
+                        <b>No Items Added </b>
+                    </p>
+                    <p>
+                        Add item to the cart From the services bar 
+                    </p>
+                    </div>
+                    </div>
+                    <hr>
+                    <div class="totalamount">
+                    <p>
+                        Total Amount 
+                    </p>
+                    <p id="totalAmount"  >  ₹0</p>
+                    </div>
+                    </div>
+
+                </div>
+                <div class="booknowmain">
+                    <div class="booknow">
+                    <h4> Book Now</h4>
+                    <form>
+                    <label for="name">Full Name </label><br>
+                    <input id="userName" class="name" type="text" placeholder="Your Name" required disabled> 
+
+                    <div>
+                         <div class="emailphone">
+                            <div>
+                        <label for="email"> E-mail</label><br>
+                       
+                        <input  id="userEmail" class="email" type="email" placeholder="Your E-mail" required disabled
+                        >
+                        </div>
+                        <br>
+                        <div>
+                        <label for="phone"> Phone number</label>
+                        <input  id="userPhone" class="phone" type="number " min="10" placeholder="PHONE NUMBER" required disabled>
+                        </div>
+                        </div>
+
+                    </div>
+                    <button class="bookbtn" id="booknow" disabled>
+                        Book Now
+                    </button>
+                    </form>
+                    <p id="successMsg" style="display:none; color:green;">
+  Thank you For
+Booking We will get back to you!
+</p>
+
+
+
+                  </div>
+               </div>
+       </div>
+                 
+        </section>
+
+        <footer id="contact">
+            <div class="premiumservicess">
+                <div class="premiumservice">
+                    <img src="download.png">
+                    <h3>Premium services</h3>
+                    <p>Elevate your wardrobe with our <br>meticulous dry cleaning,<br>ensuring garments look and <br>feel as good as new </p>
+                </div>
+                 <div class="customersupport">
+                    <img src="customer-support.png">
+                    <h3>Customer Support</h3>
+                    <p>we're committed to providing <br>prompt solutions to ensure your<br> experience is smooth and<br> worry-free
+
+                    </p>
+                 </div>
+                  <div class="hasslefree">
+                    <img src="5359940.png">
+                    <h3>Hassle-Free Delivery</h3>
+                    <p> Enjoy seamless service with our <br>convient pickup and delivery <br>options ,tailored to your <br>schedule</p>
+                  </div>
+                   <div class="affordable">
+                    <img src="best-price-icon-logo-isolated-600nw-2240243187.webp" alt="">
+                    <h3>Affordable Price </h3>
+                    <P> Experience exceptional care<br> without breaking the bank -our<br> affordable prices make laundry<br> day stress-free 
+
+                    </P>
+                   </div>
+            </div>
+
+
+            <div class="newsletter">
+                <div >
+                    <h2>Subscribe to our <br>newsletter.</h2>
+
+                </div>
+                <div >
+                    <form>
+                        <div class="inputcolumn" >
+                    <input class="full" type="text" placeholder=" Full name" required>
+                    <div><input  class="emaill" type="email" placeholder="Email" required></div>
+                    </div>
+                    
+                     <input class="subscribe" type="button" value="Subcribe">
+                      
+                </div>
+</form>
+
+            </div>
+
+
+
+            <div class="endpart"> 
+                <div class="logo">
+                    <h1>LOGO</h1>
+                    <h4>About us</h4>
+                    <P>Fresh, hygienic laundry services at your doorstep.<br>
+Fast, affordable, and handled with care.
+</P>
+                </div>
+                <div class="important">
+                    <h3>Important links</h3>
+                    <ul>
+                        <li><a href="#contact">About us</a></li>
+                        <li><a href="#contact">Contact us</a> </li>
+                        <li><a href="#contact">Privacy Policy</a> </li>
+                        <li><a href="#contact"> Terms of use</a> </li>
+                        <li><a href="#contact"> Refund Policy</a> </li>
+
+                    </ul>
+                </div>
+                <div class="contact">
+                    <h3>Contact</h3>
+                    <p>mail@site.com <br>
+                    +91 912345689</p>
+                </div>
+                <div class="folowUs">
+                    <h3>Follow Us</h3>
+                    <div>
+                      <ion-icon  class="folowicon " name="logo-facebook"></ion-icon> 
+                        <ion-icon  class="folowicon "name="logo-instagram"></ion-icon> 
+                    <ion-icon class="folowicon "  name="logo-youtube"></ion-icon> 
+
+                    </div>
+
+                </div>
+            </div>
+        </footer>
+
+ 
+     </main>
+      <script src="sccript.js" ></script>
+     
+
+<script>
+  emailjs.init("Ico0grNDN7XE8nNlL");
+</script>
+<script>
+$(document).ready(function(){
+  // Add smooth scrolling to all links
+  $("a").on('click', function(event) {
+
+    // Make sure this.hash has a value before overriding default behavior
+    if (this.hash !== "") {
+      // Prevent default anchor click behavior
+      event.preventDefault();
+
+      // Store hash
+      var hash = this.hash;
+
+      // Using jQuery's animate() method to add smooth page scroll
+      // The optional number (800) specifies the number of milliseconds it takes to scroll to the specified area
+      $('html, body').animate({
+        scrollTop: $(hash).offset().top
+      }, 800, function(){
+
+        // Add hash (#) to URL when done scrolling (default click behavior)
+        window.location.hash = hash;
+      });
+    } // End if
+  });
+});
+</script>
+
+     
+    </body>
+
+</html>
+           
+               
